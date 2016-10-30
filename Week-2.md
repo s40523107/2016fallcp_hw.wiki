@@ -3,7 +3,8 @@
 #使用ShareX
 到ShareX的官方網頁把ShareX下載下來。
 
-ShareX設定
+ShareX->
+
 Application setting->path->可以選擇要把影片放到哪裡。
 Task settings(錄影的部分會牽涉到裝到這台電腦的硬體)->screen recording->screen recording optione->最重要的檔案ffmpeg.exe(把他抓出來當作可攜的)。
 
