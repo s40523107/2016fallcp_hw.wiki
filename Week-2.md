@@ -2,6 +2,8 @@
 
  申請個人Github帳戶,如何使用Github,講解使用Github的好處。
 
+Fork:http://github.com/mdecourse->2016fallcp(按下右上角的Fork)->回到自己的帳號區,會多一個同名的倉儲(會列出是從哪裡fork)。
+
 http://github.com/mdecourse->Repositories->2016fallcadp(這門課的課程倉儲)->Wiki(寫筆記)。
 
 課程導引->Wiki(裡面點連結網址) or kmolab作為關鍵字查詢->kmolab(虎尾科大MDE)->2電腦輔助設計實習(一)->2016FallCADP->課程導引。
@@ -26,3 +28,11 @@ Task settings(錄影的部分會牽涉到裝到這台電腦的硬體)->screen re
 Video source->GDI grab(因為直接由電腦螢幕來錄影像,所以選擇GDI grab)。
 
 shift+prt screem(開始錄影),錄完之後按昨下角的stop就會存檔。
+
+#mini20616fall.7z
+
+140.130.17.17/public(在系上才可以進入)->下載mini20616fall.7z(解開之後是一個隨身的程式系統)。
+
+#如何在遠端系統把倉儲資料抓到近端
+
+2016fallcp->Clon or download(複製對應的連結,貼到SciTE)->系統管理員(下指令) path->tmp->git clon 對應的連結。
