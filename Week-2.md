@@ -1,6 +1,6 @@
-#Github
+#使用Github
  申請Github帳戶,如何使用Github,講解使用Github的好處。
-#ShareX
+#使用ShareX
 到ShareX的官方網頁把ShareX下載下來。
 
 ShareX設定
